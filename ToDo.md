@@ -1,0 +1,1 @@
+Fazer a atualização após a inclusão/exclusão direto no array $scope.army antes de fazer a chamada no $http.get/post, fazer atualização com o banco somente em caso de erro.
